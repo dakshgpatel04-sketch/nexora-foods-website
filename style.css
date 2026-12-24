@@ -982,3 +982,24 @@ img {
         transition: none;
     }
 }
+/* OFFICIAL-STYLE SOCIAL MEDIA ICONS */
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    display: block;
+    margin: 0 auto 15px;
+    transition: transform 0.3s ease;
+}
+
+.instagram-icon {
+    color: #E4405F;
+}
+
+.facebook-icon {
+    color: #1877F2;
+}
+
+.contact-option:hover .social-icon {
+    transform: scale(1.12);
+}
